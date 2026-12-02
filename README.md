@@ -7,7 +7,7 @@ This is the place where I opensource stuff and break things
 ### :zap: Recent GitHub Activity
 
   <!--START_SECTION:activity-->
-1. ❗ Opened issue [#1195](https://github.com/seakee/CPA-Manager-Plus/issues/1195) in [seakee/CPA-Manager-Plus](https://github.com/seakee/CPA-Manager-Plus)
+1. ❗ Opened issue [#1195](https://github.com/cpamp-hq/cpamp/issues/1195) in [cpamp-hq/cpamp](https://github.com/cpamp-hq/cpamp)
 2. 🗣 Commented on [#985](https://github.com/getpaseo/plugins/pull/985#issuecomment-6332321959) in [getpaseo/plugins](https://github.com/getpaseo/plugins)
 3. 🗣 Commented on [#983](https://github.com/getpaseo/plugins/issues/983#issuecomment-6332289957) in [getpaseo/plugins](https://github.com/getpaseo/plugins)
 4. 🗣 Commented on [#985](https://github.com/getpaseo/plugins/pull/985#issuecomment-6332326497) in [getpaseo/plugins](https://github.com/getpaseo/plugins)
